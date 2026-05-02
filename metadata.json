@@ -1,0 +1,6 @@
+{
+  "name": "Cloudflare Migrated App",
+  "description": "A modern company website migrated to Cloudflare D1 and Hono architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
